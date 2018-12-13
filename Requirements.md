@@ -39,3 +39,19 @@ R.10.3. When registering for an event, the person's first name, last name, email
 R.10.4. The system should allow registering a person for an event as a walk-in with pre-registering
 
 R.10.5. After the event has occurred, all registered users should be marked as either attended or not attended
+
+## Pre-qualification for boot camp (15)
+
+R.15.1. The system will provide a function that doesn't require a login to be accessed by the public
+
+R.15.2. The function will allow configuring a set of questions and multiple choice answers with one or more answers.
+
+R.15.3. The system shall allow a multiple choice question to have a single answer or multiple answers.
+
+R.15.4. The system shall require a multiple choice question with multiple correct answers to be answered correctly only if all multiple choice answer are selected.
+
+R.15.5. The system shall allow a question to be true or false.
+
+R.15.6. The system shall allow a questions to have a value represented as a positive integer.
+
+R.15.7. The system shall produce a final score as a percentage based on calculated the total correct answer values divided by the total possible points
