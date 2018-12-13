@@ -1,6 +1,6 @@
 # Requirements
 
-## (1) Security
+## Security (1)
 
 R.1.1. The system should require all users of the system to log into the system with a valid user and password
 
@@ -16,7 +16,19 @@ R.1.3.3. Some number of previous passwords cannot be reused
 
 R.1.4. The user name may require a minimum length
 
-## (10) Registering visitors for events
+## Privileges (5)
+
+This will be a role-based privilege system. It will contain users, roles, and privileges. Users are related to zero or more roles. Roles are related to zero or more privileges. Privileges allow the use to perform functions in the system. A privilege may be related to zero or more roles. A user has a privilege if related to ANY role that has that privilege. For example, there may be a privilege for creating new users. That privilege may be related to the SystemAdministrative role. Therefore, a user related to the SystemAdministration role will have the privilege to create new users. 
+
+Some functions within the system will be related to privileges. If so, in order to execute that function, the user must have the privilege in at least one of their roles.
+
+R.5.1. The system will support the ability to log in based on a privilege.
+
+R.5.2. The system will support the ability to create, update, and remove for all entities based on a individual privileges by entity. (e.g. adding users will require one privilege while changing users will require a different privilege)
+
+R.5.3. The system will assign privilege to user at login time. User, role, and privilege changes while a user is logged in will not take effect until the user logs out and logs in again.
+
+## Registering visitors for events (10)
 
 R.10.1. All events requiring registration must be entered into the system.
 
